@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyTech - Premium Mechanical Keyboards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">KeyTech</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <div class="cart-icon">🛒</div>
+                <div class="cart-badge" id="cart-badge">0</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1 class="hero-title">Premium Mechanical Keyboards</h1>
+            <p class="hero-subtitle">Experience the perfect blend of performance, comfort, and style</p>
+            <a href="#featured-products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="main-container">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">⌨️</div>
+                    <h3>Mechanical Keyboards</h3>
+                    <p>Full-size and compact keyboards</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🔧</div>
+                    <h3>Switches & Parts</h3>
+                    <p>Upgrades and replacement components</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Keycaps</h3>
+                    <p>Custom-designed keycap sets</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎧</div>
+                    <h3>Accessories</h3>
+                    <p>Cables, stands, and more</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products-section" id="featured-products">
+        <div class="main-container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="filter-buttons" id="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="keyboards">Keyboards</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+                <button class="filter-btn" data-filter="wireless">Wireless</button>
+            </div>
+            <div class="products-grid" id="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card" data-category="keyboards">
+                    <div class="product-card-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='200' viewBox='0 0 250 200'%3E%3Crect fill='%23f0f0f0' width='250' height='200'/%3E%3Ctext x='50%' y='50%' font-size='16' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EErgoPro Keyboard%3C/text%3E%3C/svg%3E"
+                            alt="ErgoPro Mechanical Keyboard">
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">ErgoPro Mechanical Keyboard</h3>
+                        <div class="product-card-price">1,200 MAD</div>
+                        <p class="product-card-description">Premium mechanical switches with ergonomic design</p>
+                        <div class="product-card-actions">
+                            <a href="product.html" class="product-card-btn">View Details</a>
+                            <button class="quick-add-btn" data-product-id="1"
+                                data-product-title="ErgoPro Mechanical Keyboard" data-product-price="1200">Quick
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card" data-category="keyboards">
+                    <div class="product-card-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='200' viewBox='0 0 250 200'%3E%3Crect fill='%23f0f0f0' width='250' height='200'/%3E%3Ctext x='50%' y='50%' font-size='16' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3ECompact Pro%3C/text%3E%3C/svg%3E"
+                            alt="CompactPro Keyboard">
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">CompactPro 60% Keyboard</h3>
+                        <div class="product-card-price">850 MAD</div>
+                        <p class="product-card-description">Space-saving compact keyboard with RGB lighting</p>
+                        <div class="product-card-actions">
+                            <a href="product.html" class="product-card-btn">View Details</a>
+                            <button class="quick-add-btn" data-product-id="2"
+                                data-product-title="CompactPro 60% Keyboard" data-product-price="850">Quick Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card" data-category="gaming">
+                    <div class="product-card-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='200' viewBox='0 0 250 200'%3E%3Crect fill='%23f0f0f0' width='250' height='200'/%3E%3Ctext x='50%' y='50%' font-size='16' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EGamingMax%3C/text%3E%3C/svg%3E"
+                            alt="GamingMax Keyboard">
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">GamingMax Mechanical Keyboard</h3>
+                        <div class="product-card-price">1,500 MAD</div>
+                        <p class="product-card-description">Ultimate gaming keyboard with advanced macros</p>
+                        <div class="product-card-actions">
+                            <a href="product.html" class="product-card-btn">View Details</a>
+                            <button class="quick-add-btn" data-product-id="3"
+                                data-product-title="GamingMax Mechanical Keyboard" data-product-price="1500">Quick
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card" data-category="wireless">
+                    <div class="product-card-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='200' viewBox='0 0 250 200'%3E%3Crect fill='%23f0f0f0' width='250' height='200'/%3E%3Ctext x='50%' y='50%' font-size='16' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EMinimalist%3C/text%3E%3C/svg%3E"
+                            alt="Minimalist Keyboard">
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Minimalist Wireless Keyboard</h3>
+                        <div class="product-card-price">950 MAD</div>
+                        <p class="product-card-description">Sleek wireless design for modern workspaces</p>
+                        <div class="product-card-actions">
+                            <a href="product.html" class="product-card-btn">View Details</a>
+                            <button class="quick-add-btn" data-product-id="4"
+                                data-product-title="Minimalist Wireless Keyboard" data-product-price="950">Quick
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="main-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About KeyTech</h4>
+                    <p>Your destination for premium mechanical keyboards and accessories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: support@keytech.com</p>
+                    <p>Phone: +212 5XX XXX XXX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KeyTech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErgoPro Mechanical Keyboard - KeyTech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">KeyTech</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <div class="cart-icon">🛒</div>
+                <div class="cart-badge" id="cart-badge">0</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+        <div class="product-container">
+            <!-- Left Column: Product Images -->
+            <div class="product-images">
+                <div class="main-image">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect fill='%23f0f0f0' width='400' height='300'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EMain Product Image%3C/text%3E%3C/svg%3E"
+                        alt="ErgoPro Mechanical Keyboard - Main View">
+                </div>
+                <div class="thumbnail-gallery">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80' viewBox='0 0 100 80'%3E%3Crect fill='%23e8e8e8' width='100' height='80'/%3E%3Ctext x='50%' y='50%' font-size='10' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EView 1%3C/text%3E%3C/svg%3E"
+                        alt="Thumbnail 1" class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80' viewBox='0 0 100 80'%3E%3Crect fill='%23e8e8e8' width='100' height='80'/%3E%3Ctext x='50%' y='50%' font-size='10' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EView 2%3C/text%3E%3C/svg%3E"
+                        alt="Thumbnail 2" class="thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80' viewBox='0 0 100 80'%3E%3Crect fill='%23e8e8e8' width='100' height='80'/%3E%3Ctext x='50%' y='50%' font-size='10' fill='%23999' text-anchor='middle' dominant-baseline='middle'%3EView 3%3C/text%3E%3C/svg%3E"
+                        alt="Thumbnail 3" class="thumbnail">
+                </div>
+            </div>
+
+            <!-- Right Column: Product Details -->
+            <div class="product-details">
+                <h1 class="product-title">ErgoPro Mechanical Keyboard</h1>
+
+                <div class="product-price">1,200 MAD</div>
+
+                <p class="product-description">
+                    Experience ultimate typing comfort with the ErgoPro Mechanical Keyboard. Featuring premium
+                    mechanical switches,
+                    an ergonomic design, and customizable RGB lighting. Perfect for professionals, developers, and
+                    gaming enthusiasts
+                    who demand the best in performance and comfort.
+                </p>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <label for="switch-variant" class="option-label">Switch Variant:</label>
+                        <select id="switch-variant" class="dropdown">
+                            <option value="blue">Blue Switches - Clicky</option>
+                            <option value="red">Red Switches - Linear</option>
+                            <option value="brown">Brown Switches - Tactile</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="quantity" class="option-label">Quantity:</label>
+                        <div class="quantity-selector">
+                            <button id="qty-decrease" class="qty-button">−</button>
+                            <input type="number" id="quantity" class="qty-input" value="1" min="1" max="10">
+                            <button id="qty-increase" class="qty-button">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="add-to-cart" class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

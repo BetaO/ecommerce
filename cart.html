@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - KeyTech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">KeyTech</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <div class="cart-icon">🛒</div>
+                <div class="cart-badge" id="cart-badge">0</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart Section -->
+    <main class="main-container">
+        <section class="cart-section">
+            <h1 class="cart-title">Shopping Cart</h1>
+
+            <!-- Cart Empty State -->
+            <div class="cart-empty" id="cart-empty">
+                <div class="empty-state-icon">🛒</div>
+                <h2>Your cart is empty</h2>
+                <p>Start shopping to add items to your cart</p>
+                <a href="index.html" class="cta-button">Continue Shopping</a>
+            </div>
+
+            <!-- Cart Content -->
+            <div class="cart-content" id="cart-content" style="display: none;">
+                <!-- Cart Items Table -->
+                <div class="cart-items-container">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-items-tbody">
+                            <!-- Cart items will be populated here -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary-section">
+                    <div class="cart-summary">
+                        <div class="summary-row">
+                            <span class="summary-label">Subtotal:</span>
+                            <span class="summary-value" id="subtotal">0 MAD</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Shipping:</span>
+                            <span class="summary-value" id="shipping">Free</span>
+                        </div>
+                        <div class="summary-row"
+                            style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0;">
+                            <span class="summary-label total-label">Total:</span>
+                            <span class="summary-value total-value" id="total">0 MAD</span>
+                        </div>
+                    </div>
+
+                    <!-- Cart Actions -->
+                    <div class="cart-actions">
+                        <button class="btn-cancel" id="continue-shopping-btn">Continue Shopping</button>
+                        <button class="btn-checkout">Proceed to Checkout</button>
+                    </div>
+
+                    <!-- Clear Cart Button -->
+                    <button class="btn-clear-cart" id="clear-cart-btn">Clear Entire Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="main-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About KeyTech</h4>
+                    <p>Your destination for premium mechanical keyboards and accessories.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Shop</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: support@keytech.com</p>
+                    <p>Phone: +212 5XX XXX XXX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KeyTech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Confirmation Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box">
+            <h2 id="modal-title">Confirm Action</h2>
+            <p id="modal-message">Are you sure?</p>
+            <div class="modal-actions">
+                <button class="modal-btn modal-btn-cancel" id="modal-cancel-btn">Cancel</button>
+                <button class="modal-btn modal-btn-confirm" id="modal-confirm-btn">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
